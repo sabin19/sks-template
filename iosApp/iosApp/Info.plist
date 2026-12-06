@@ -24,11 +24,13 @@
 	<string>1.0.0</string>
 	<key>CFBundleVersion</key>
 	<string>1.0</string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
 	<key>NSAppTransportSecurity</key>
 	<dict>
 		<key>NSExceptionDomains</key>
 		<dict>
-			<key>mcini.tv</key>
+			<key>example.com</key>
 			<dict>
 				<key>NSExceptionAllowsInsecureHTTPLoads</key>
 				<true/>
@@ -37,12 +39,10 @@
 			</dict>
 		</dict>
 	</dict>
-	<key>LSRequiresIPhoneOS</key>
-	<true/>
 	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
-	<string>Our app uses location always for tracking user&apos;s location while on the processing payment.</string>
+	<string>Our app uses location always for tracking user's location while on the processing payment.</string>
 	<key>NSLocationWhenInUseUsageDescription</key>
-	<string>Our app uses location always for tracking user&apos;s location while on the processing payment.</string>
+	<string>Our app uses location always for tracking user's location while on the processing payment.</string>
 	<key>NSUserNotificationsUsageDescription</key>
 	<string>Notification permission required for showing transactional notifications</string>
 	<key>UIApplicationSceneManifest</key>

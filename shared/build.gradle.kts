@@ -92,7 +92,19 @@ kotlin {
 
 android {
     namespace = "com.sks.template.shared"
-    compileSdk = libs.versions.android.compileSdk.get().toInt()
+    val sdkVersion = libs.versions.android.compileSdk.get()
+    val sdkParts = sdkVersion.split(".")
+    val major = sdkParts[0].toInt()
+    val minor = if (sdkParts.size > 1) sdkParts[1].toInt() else null
+    compileSdk {
+        version = if (minor != null) {
+            release(major) {
+                minorApiLevel = minor
+            }
+        } else {
+            release(major)
+        }
+    }
 
     defaultConfig {
         minSdk = libs.versions.android.minSdk.get().toInt()
